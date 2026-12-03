@@ -245,22 +245,11 @@ const ProjectSection: React.FC<{
                                 cursor: 'pointer',
                             }}
                         >
-                            <motion.div
-                                className="w-full h-full"
-                                animate={{ y: [-15, 15] }}
-                                transition={{
-                                    duration: 5,
-                                    repeat: Infinity,
-                                    repeatType: "reverse",
-                                    ease: "easeInOut",
-                                }}
-                            >
-                                <img
-                                    src={project.images[0]}
-                                    alt={project.title}
-                                    className="w-full h-full object-cover"
-                                />
-                            </motion.div>
+                            <img
+                                src={project.images[0]}
+                                alt={project.title}
+                                className="w-full h-full object-cover"
+                            />
                         </motion.div>
                     )}
                 </div>
