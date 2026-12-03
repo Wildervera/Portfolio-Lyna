@@ -712,7 +712,7 @@ const IATSection: React.FC<{
         </motion.div>
 
         {/* Carousel wrapper — relative for arrow buttons */}
-        <div style={{ position: 'relative', maxWidth: '960px', margin: '0 auto', width: '100%' }}>
+        <div style={{ position: 'relative', margin: '0 auto', width: '100%' }}>
 
           {/* ← Prev arrow */}
           {canPrev && (
@@ -754,7 +754,7 @@ const IATSection: React.FC<{
                   <div key={i} className="flex-col md:flex-row" style={{ width: `${100 / total}%`, flexShrink: 0, display: 'flex', minHeight: '480px' }}>
 
                     {/* ── Before panel (white) ── */}
-                    <div style={{ flex: 1, background: '#FFFFFF', display: 'flex', flexDirection: 'column' }}>
+                    <div className="min-w-0" style={{ flex: 1, background: '#FFFFFF', display: 'flex', flexDirection: 'column' }}>
                       {/* Text header */}
                       <div style={{ padding: '36px 36px 0', overflow: 'hidden' }}>
                         <motion.span
@@ -782,13 +782,13 @@ const IATSection: React.FC<{
                           src={img}
                           alt={`Before – slide ${i + 1}`}
                           draggable={false}
-                          style={{ width: '200%', maxWidth: 'none', height: 'auto', display: 'block', objectFit: 'contain' }}
+                          style={{ width: '200%', maxWidth: 'none', height: 'auto', display: 'block', flexShrink: 0 }}
                         />
                       </div>
                     </div>
 
                     {/* ── After panel (blue) ── */}
-                    <div style={{ flex: 1, background: '#B4CAD5', display: 'flex', flexDirection: 'column', overflow: 'hidden' }}>
+                    <div className="min-w-0" style={{ flex: 1, background: '#B4CAD5', display: 'flex', flexDirection: 'column', overflow: 'hidden' }}>
                       {/* Text header */}
                       <div style={{ padding: '36px 36px 0', overflow: 'hidden' }}>
                         <motion.span
@@ -816,7 +816,7 @@ const IATSection: React.FC<{
                           src={img}
                           alt={`After – slide ${i + 1}`}
                           draggable={false}
-                          style={{ width: '200%', maxWidth: 'none', height: 'auto', display: 'block', objectFit: 'contain', marginLeft: '-100%' }}
+                          style={{ width: '200%', maxWidth: 'none', height: 'auto', display: 'block', flexShrink: 0, marginLeft: '-100%' }}
                         />
                       </div>
                     </div>
@@ -2057,10 +2057,10 @@ const ProjectContent: React.FC<{ project: Project }> = ({ project }) => {
                           <div className="absolute top-[16px] left-1/2 -translate-x-1/2 w-1.5 h-1.5 rounded-full bg-black border border-white/5 shadow-inner z-20"></div>
 
                           {/* Screen Content */}
-                          <div className="relative w-full aspect-[3/4] bg-black rounded-[22px] md:rounded-[34px] overflow-hidden border border-black/20 flex items-center justify-center">
+                          <div className="relative w-full aspect-[1042/1476] bg-[#1A1A1A] rounded-[22px] md:rounded-[34px] overflow-hidden">
                             <video
                               src={caseStudy.solution.demoVideo}
-                              className="w-full h-full object-contain"
+                              className="absolute inset-0 block w-full h-full scale-[1.01] object-cover"
                               autoPlay
                               muted
                               playsInline
@@ -2090,11 +2090,10 @@ const ProjectContent: React.FC<{ project: Project }> = ({ project }) => {
                           </div>
 
                           {/* Screen Content */}
-                          <div className="relative w-full aspect-[1872/1334] bg-gradient-to-b from-[#8B7FF0] via-[#C3B8FD] to-[#F1EEFE] rounded-[18px] overflow-hidden border border-black/20 flex items-center justify-center">
+                          <div className="relative w-full aspect-[1872/1334] bg-[#1A1A1A] rounded-[18px] overflow-hidden">
                             <video
                               src={caseStudy.solution.demoVideo}
-                              className="w-full h-full object-contain"
-                              style={{ backgroundColor: '#FAF9F6' }}
+                              className="absolute inset-0 block w-full h-full scale-[1.01] object-cover"
                               autoPlay
                               muted
                               loop
