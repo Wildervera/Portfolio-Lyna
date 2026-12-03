@@ -14,8 +14,8 @@ const HERO_LAYOUT = {
   /** Nombre "Seridji" — posición independiente (DESKTOP) */
   nameSeridji: { left: '60%', top: '45%' },
 
-  /** Párrafo "I'm an overthinker, which helps me catch..." (DESKTOP) */
-  paragraph: { left: '10%', bottom: '10%', maxWidth: '280px' },
+  /** Párrafo de introducción (DESKTOP) */
+  paragraph: { left: '10%', bottom: '6%', maxWidth: '280px' },
 
   /** Párrafo (MOBILE/TABLET) */
   paragraphMobile: { right: '4vw', top: '24%', maxWidth: '31vw' },
@@ -48,7 +48,7 @@ const Hero: React.FC = () => {
         {/* MOBILE/TABLET: Name on one line + paragraph — LEFT side */}
         <div
           className="absolute z-20 md:hidden flex flex-col"
-          style={{ left: '5vw', top: '22%', maxWidth: '38vw', gap: '80px' }}
+          style={{ left: '5vw', top: '22%', maxWidth: '38vw', gap: '96px' }}
         >
           {/* Lyna Seridji on the same horizontal line */}
           <div className="flex flex-row gap-[0.3em]">
@@ -78,7 +78,7 @@ const Hero: React.FC = () => {
               visible: { transition: { staggerChildren: 0.25, delayChildren: 0.3 } }
             }}
           >
-            {"I'm an overthinker, which helps me catch what others often miss and turn complexity into intuitive experiences.".split(" ").map((word, i) => (
+            {"I notice what’s easy to overlook and question what is usually taken for granted. That’s how I turn complex products into intuitive experiences.".split(" ").map((word, i) => (
               <motion.span
                 key={i}
                 style={{ marginRight: "0.25em" }}
@@ -244,7 +244,7 @@ const Hero: React.FC = () => {
         >
           <motion.p
             className="font-normal flex flex-wrap"
-            style={{ fontSize: 'clamp(13px, 1.758vw, 26px)', lineHeight: '1.5', fontFamily: "'Inter', sans-serif" }}
+            style={{ fontSize: 'calc(clamp(13px, 1.758vw, 26px) - 5pt)', lineHeight: '1.5', fontFamily: "'Inter', sans-serif" }}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, margin: "-10%" }}
@@ -253,7 +253,7 @@ const Hero: React.FC = () => {
               visible: { transition: { staggerChildren: 0.25, delayChildren: 0.3 } }
             }}
           >
-            {"I'm an overthinker, which helps me catch what others often miss and turn complexity into intuitive experiences.".split(" ").map((word, i) => (
+            {"I notice what’s easy to overlook and question what is usually taken for granted. That’s how I turn complex products into intuitive experiences.".split(" ").map((word, i) => (
               <motion.span
                 key={i}
                 style={{ marginRight: "0.25em" }}
