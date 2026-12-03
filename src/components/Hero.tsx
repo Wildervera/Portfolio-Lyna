@@ -168,11 +168,8 @@ const Hero: React.FC = () => {
                 hidden: { opacity: 0, scale: 0.8, x: "100vw", y: -80, rotate: -15 },
                 visible: { opacity: 1, scale: 1, x: 0, y: 0, rotate: 0, transition: { type: "tween", duration: 1.5, ease: "easeOut" } }
               }}
-              whileHover={{ scale: 1.05 }}
             >
-              <motion.span
-                animate={{ y: [0, -4, 0] }}
-                transition={{ duration: 3.5, repeat: Infinity, ease: "easeInOut", delay: 0 }}
+              <span
                 className="flex items-center gap-2 bg-white text-[#111111] rounded-full whitespace-nowrap shadow-sm"
                 style={{ border: '4px solid #F0F2F5', padding: '3px 12px 3px 3px', fontSize: 'clamp(11px, 3.5vw, 16px)', fontWeight: 500 }}
               >
@@ -183,7 +180,7 @@ const Hero: React.FC = () => {
                   <Star size="55%" strokeWidth={2.5} fill="currentColor" />
                 </div>
                 4+ years of experience
-              </motion.span>
+              </span>
             </motion.div>
             <motion.div
               className="cursor-pointer pointer-events-auto z-30 relative"
@@ -191,11 +188,8 @@ const Hero: React.FC = () => {
                 hidden: { opacity: 0, scale: 0.8, x: "120vw", y: -100, rotate: -35 },
                 visible: { opacity: 1, scale: 1, x: 0, y: 0, rotate: 0, transition: { type: "tween", duration: 1.5, ease: "easeOut" } }
               }}
-              whileHover={{ scale: 1.05 }}
             >
-              <motion.span
-                animate={{ y: [0, -5, 0] }}
-                transition={{ duration: 4.2, repeat: Infinity, ease: "easeInOut", delay: 0.2 }}
+              <span
                 className="flex items-center gap-2 bg-white text-[#111111] rounded-full whitespace-nowrap shadow-sm"
                 style={{ border: '4px solid #F0F2F5', padding: '3px 12px 3px 3px', fontSize: 'clamp(11px, 3.5vw, 16px)', fontWeight: 500 }}
               >
@@ -206,7 +200,7 @@ const Hero: React.FC = () => {
                   <Layers size="55%" strokeWidth={2.5} />
                 </div>
                 End-to-end Designer
-              </motion.span>
+              </span>
             </motion.div>
             <motion.div
               className="cursor-pointer pointer-events-auto z-30 relative"
@@ -214,11 +208,8 @@ const Hero: React.FC = () => {
                 hidden: { opacity: 0, scale: 0.8, x: "140vw", y: -120, rotate: 45 },
                 visible: { opacity: 1, scale: 1, x: 0, y: 0, rotate: 0, transition: { type: "tween", duration: 1.5, ease: "easeOut" } }
               }}
-              whileHover={{ scale: 1.05 }}
             >
-              <motion.span
-                animate={{ y: [0, -6, 0] }}
-                transition={{ duration: 3.8, repeat: Infinity, ease: "easeInOut", delay: 0.5 }}
+              <span
                 className="flex items-center gap-2 bg-white text-[#111111] rounded-full whitespace-nowrap shadow-sm"
                 style={{ border: '4px solid #F0F2F5', padding: '3px 12px 3px 3px', fontSize: 'clamp(11px, 3.5vw, 16px)', fontWeight: 500 }}
               >
@@ -229,7 +220,7 @@ const Hero: React.FC = () => {
                   <Briefcase size="55%" strokeWidth={2.5} />
                 </div>
                 B2B | B2C | Saas
-              </motion.span>
+              </span>
             </motion.div>
           </motion.div>
         </div>
@@ -290,11 +281,8 @@ const Hero: React.FC = () => {
               hidden: { opacity: 0, scale: 0.8, x: "100vw", y: -80, rotate: -15 },
               visible: { opacity: 1, scale: 1, x: 0, y: 0, rotate: 0, transition: { type: "tween", duration: 1.5, ease: "easeOut" } }
             }}
-            whileHover={{ scale: 1.05 }}
           >
-            <motion.div
-              animate={{ y: [0, -6, 0] }}
-              transition={{ duration: 4, repeat: Infinity, ease: "easeInOut", delay: 0 }}
+            <div
               className="flex items-center gap-3 bg-white text-[#111111] rounded-full whitespace-nowrap shadow-sm"
               style={{
                 border: 'clamp(3px, 0.586vw, 6px) solid #F0F2F5',
@@ -312,7 +300,7 @@ const Hero: React.FC = () => {
                 <Star size="55%" strokeWidth={2.5} fill="currentColor" />
               </div>
               4+ years of experience
-            </motion.div>
+            </div>
           </motion.div>
 
           {/* Pill 2 */}
@@ -326,11 +314,8 @@ const Hero: React.FC = () => {
               hidden: { opacity: 0, scale: 0.8, x: "120vw", y: -100, rotate: 45 },
               visible: { opacity: 1, scale: 1, x: 0, y: 0, rotate: 0, transition: { type: "tween", duration: 1.5, ease: "easeOut" } }
             }}
-            whileHover={{ scale: 1.05 }}
           >
-            <motion.div
-              animate={{ y: [0, -5, 0] }}
-              transition={{ duration: 3.5, repeat: Infinity, ease: "easeInOut", delay: 0.5 }}
+            <div
               className="flex items-center gap-3 bg-white text-[#111111] rounded-full whitespace-nowrap shadow-sm"
               style={{
                 border: 'clamp(3px, 0.586vw, 6px) solid #F0F2F5',
@@ -348,7 +333,7 @@ const Hero: React.FC = () => {
                 <Briefcase size="55%" strokeWidth={2.5} />
               </div>
               B2B | B2C | Saas
-            </motion.div>
+            </div>
           </motion.div>
 
           {/* Pill 3 */}
@@ -362,11 +347,8 @@ const Hero: React.FC = () => {
               hidden: { opacity: 0, scale: 0.8, x: "140vw", y: -120, rotate: -45 },
               visible: { opacity: 1, scale: 1, x: 0, y: 0, rotate: 0, transition: { type: "tween", duration: 1.5, ease: "easeOut" } }
             }}
-            whileHover={{ scale: 1.05 }}
           >
-            <motion.div
-              animate={{ y: [0, -7, 0] }}
-              transition={{ duration: 4.2, repeat: Infinity, ease: "easeInOut", delay: 0.2 }}
+            <div
               className="flex items-center gap-3 bg-white text-[#111111] rounded-full whitespace-nowrap shadow-sm"
               style={{
                 border: 'clamp(3px, 0.586vw, 6px) solid #F0F2F5',
@@ -384,7 +366,7 @@ const Hero: React.FC = () => {
                 <Layers size="55%" strokeWidth={2.5} />
               </div>
               End-to-end Designer
-            </motion.div>
+            </div>
           </motion.div>
         </motion.div>
       </div>
