@@ -15,6 +15,20 @@ const TestimonialsSection: React.FC = () => {
     {
       text: (
         <>
+          Lyna is one of the greatest UI UX Designers I have working with it in my entire career. I strongly recommend work with her in Digital projects.{' '}
+          <span style={{ backgroundColor: '#D6EAF8', padding: '0 2px', borderRadius: '2px' }}>
+            She has a growth mindset, open to different perspective and exploring different angles
+          </span>
+          {' '}to deliver the best experience possible to users
+        </>
+      ),
+      author: "Leonardo Leal",
+      role: "CMO",
+      avatar: "/testimonials/leonardo-leal.png"
+    },
+    {
+      text: (
+        <>
           Lyna joined my team as a UI/UX Designer and quickly{' '}
           <span style={{ backgroundColor: '#D6EAF8', padding: '0 2px', borderRadius: '2px' }}>
             demonstrated a strong understanding of the project, along with a clear sense of leadership and professionalism
@@ -132,12 +146,12 @@ const TestimonialsSection: React.FC = () => {
           What It's Like To Work With Me
         </h2>
 
-        <div className="relative w-full px-8 md:px-12">
+        <div className="relative w-full px-5 sm:px-8 md:px-12">
           {/* Controls */}
           <button
             onClick={prevSlide}
             disabled={currentIndex === 0}
-            className="absolute left-0 top-1/2 -translate-y-1/2 z-10 p-3 rounded-full bg-white/80 backdrop-blur-sm shadow-md border border-gray-100 text-gray-800 disabled:opacity-30 disabled:cursor-not-allowed hover:bg-white transition-all hover:scale-105"
+            className="absolute left-0 top-1/2 -translate-y-1/2 z-10 p-2 sm:p-3 rounded-full bg-white/80 backdrop-blur-sm shadow-md border border-gray-100 text-gray-800 disabled:opacity-30 disabled:cursor-not-allowed hover:bg-white transition-all hover:scale-105"
             aria-label="Previous testimonials"
           >
             <ChevronLeft size={24} />
@@ -146,7 +160,7 @@ const TestimonialsSection: React.FC = () => {
           <button
             onClick={nextSlide}
             disabled={currentIndex === maxIndex}
-            className="absolute right-0 top-1/2 -translate-y-1/2 z-10 p-3 rounded-full bg-white/80 backdrop-blur-sm shadow-md border border-gray-100 text-gray-800 disabled:opacity-30 disabled:cursor-not-allowed hover:bg-white transition-all hover:scale-105"
+            className="absolute right-0 top-1/2 -translate-y-1/2 z-10 p-2 sm:p-3 rounded-full bg-white/80 backdrop-blur-sm shadow-md border border-gray-100 text-gray-800 disabled:opacity-30 disabled:cursor-not-allowed hover:bg-white transition-all hover:scale-105"
             aria-label="Next testimonials"
           >
             <ChevronRight size={24} />
